@@ -22,12 +22,13 @@
 05_Archive/2026/*
 !05_Archive/2026/.gitkeep
 
-# Personal brand files & downloaded fonts (keep official OpenStage logo SVGs)
+# User's own personal brand files & downloaded fonts (keep template clean)
 01_Brand_Kit/Logos_Icons/*
 !01_Brand_Kit/Logos_Icons/.gitkeep
-!01_Brand_Kit/Logos_Icons/openstage-*.svg
 01_Brand_Kit/Fonts/*
 !01_Brand_Kit/Fonts/.gitkeep
+# Keep OpenStage repo SVG branding tracked; ignore large social PNG exports
+assets/brand/*.png
 06_Tools_Setup/.venv_tts/
 __pycache__/
 *.pyc

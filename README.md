@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./01_Brand_Kit/Logos_Icons/openstage-banner.svg" alt="OpenStage — One-Click Open-Source Video Studio" width="100%" />
+  <img src="./assets/brand/openstage-banner.svg" alt="OpenStage — One-Click Open-Source Video Studio" width="100%" />
 </p>
 
 <p align="center">
