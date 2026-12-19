@@ -2,6 +2,13 @@
   <img src="./01_Brand_Kit/Logos_Icons/openstage-banner.svg" alt="OpenStage — One-Click Open-Source Video Studio" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/GautamSharma-coder/openstage-studio/stargazers"><img src="https://img.shields.io/github/stars/GautamSharma-coder/openstage-studio?style=flat-square&color=C6F277&labelColor=0B1118" alt="GitHub Stars" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-F3F6F4?style=flat-square&labelColor=0B1118" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-FF8066?style=flat-square&labelColor=0B1118" alt="Cross-platform" />
+  <img src="https://img.shields.io/badge/setup-1--click%20%7C%201--prompt-C6F277?style=flat-square&labelColor=0B1118" alt="One-Click or One-Prompt" />
+</p>
+
 # OpenStage — One-Click Open-Source Video Studio
 
 A clean, editor-grade folder structure, brand design system, retention-focused templates, **zero-dependency open-source asset downloader**, AND **one-click code-to-video toolchain setup** (`Lemo-Opuscar`, `Edge-TTS`, `Kokoro-ONNX`, `Faster-Whisper`, `HyperFrames CLI`, and `SIL OFL` fonts) — built for creators in **any niche** (tech, science, finance, history, education, storytelling, startups).
@@ -117,14 +124,15 @@ Copies `03_Templates/Video_Project_Template/` into `04_Active_Projects/EP00X_You
 
 ---
 
-## Publish Your Own Copy to GitHub
-
+## Clone & Install
 ```bash
-cd OpenStage
-git init
-git add .
-git commit -m "Initial commit: OpenStage one-click open-source video studio"
-git branch -M main
-git remote add origin https://github.com/<your-username>/openstage.git
-git push -u origin main
+git clone https://github.com/GautamSharma-coder/openstage-studio.git
+cd openstage-studio
 ```
+
+## Contributing & Community
+Contributions are welcome — see **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** to add new open-source asset packs, LUTs, style guides, or platform fixes. Found a bug or want a new pack? [Open an issue](https://github.com/GautamSharma-coder/openstage-studio/issues).
+
+---
+
+*Built with open-source tools by [GautamSharma-coder](https://github.com/GautamSharma-coder). If OpenStage saves you hours of setup, consider leaving a star so other creators can find it!*

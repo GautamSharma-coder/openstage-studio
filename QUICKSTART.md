@@ -7,8 +7,8 @@ Go from downloading **OpenStage** to producing your first video in minutes — w
 ## Step 1: Get the Kit & Check Prerequisites
 Clone the repo (or click **Code → Download ZIP** on GitHub and unzip it):
 ```bash
-git clone https://github.com/<your-username>/openstage.git
-cd openstage
+git clone https://github.com/GautamSharma-coder/openstage-studio.git
+cd openstage-studio
 ```
 
 Install prerequisites if you don't have them yet:

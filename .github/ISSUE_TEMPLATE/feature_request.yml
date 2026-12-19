@@ -1,0 +1,20 @@
+name: Suggest Asset Pack or Feature
+description: Recommend a new CC0/MIT asset pack, style guide, LUT, or tool integration.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Upstream Source URL (if suggesting an asset/tool)
+      placeholder: "https://github.com/..."
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: "e.g. CC0-1.0, MIT, ISC, Apache-2.0, CC BY 4.0"
+  - type: textarea
+    id: details
+    attributes:
+      label: Why would this help creators?
+    validations:
+      required: true

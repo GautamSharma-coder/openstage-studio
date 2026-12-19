@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a problem with setup, downloads, TTS, Lemo-Opuscar, or HyperFrames.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 10/11
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Tool Versions
+      placeholder: "e.g. Node v22.19, FFmpeg 7.1, Python 3.12"
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Paste the command you ran and the error output.
+    validations:
+      required: true
