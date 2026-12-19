@@ -1,0 +1,142 @@
+{
+  "name": "OpenStage — Open-Source Asset Pack Downloader",
+  "version": "1.0.0",
+  "defaultOutputRelative": "..",
+  "brandPalette": {
+    "bgPrimary": "#0B1118",
+    "bgSurface": "#141F29",
+    "borderSubtle": "#2B3A42",
+    "textPrimary": "#F3F6F4",
+    "textSecondary": "#A5B5B0",
+    "accentLime": "#C6F277",
+    "accentCoral": "#FF8066"
+  },
+  "svgPacks": [
+    {
+      "id": "lucide",
+      "type": "npm",
+      "pkg": "lucide-static",
+      "copyFromRel": "icons",
+      "destSubdir": "Tech_Icons_SVGs/01_Lucide_UI_Icons",
+      "label": "Lucide UI & Diagram Icons",
+      "license": "ISC",
+      "sourceUrl": "https://github.com/lucide-icons/lucide"
+    },
+    {
+      "id": "phosphor",
+      "type": "npm",
+      "pkg": "@phosphor-icons/core",
+      "copyFromRel": "assets/duotone",
+      "destSubdir": "Tech_Icons_SVGs/02_Phosphor_Duotone",
+      "label": "Phosphor Duotone Icons",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/phosphor-icons/core"
+    },
+    {
+      "id": "lobe",
+      "type": "npm",
+      "pkg": "@lobehub/icons-static-svg",
+      "copyFromRel": "icons",
+      "destSubdir": "Tech_Icons_SVGs/03_AI_LLM_Lobe_Icons",
+      "label": "Lobe AI & LLM Brand Icons",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/lobehub/lobe-icons"
+    },
+    {
+      "id": "simple-icons",
+      "type": "npm",
+      "pkg": "simple-icons",
+      "copyFromRel": "icons",
+      "destSubdir": "Tech_Icons_SVGs/04_Tech_Brands_Simple_Icons",
+      "label": "Simple Icons Tech Brands",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons"
+    },
+    {
+      "id": "devicon",
+      "type": "npm",
+      "pkg": "devicon",
+      "copyFromRel": "icons",
+      "destSubdir": "Tech_Icons_SVGs/05_Dev_Stack_Devicon",
+      "label": "Devicon Full-Color Stack Logos",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/devicons/devicon"
+    },
+    {
+      "id": "doodle-icons",
+      "type": "github-doodles",
+      "repo": "oreo-design/doodle-icons",
+      "destSubdir": "Tech_Icons_SVGs/06_Hand_Drawn_Doodles/doodle_icons",
+      "label": "Doodle Icons (Static + Animated)",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/oreo-design/doodle-icons"
+    },
+    {
+      "id": "handy-arrows",
+      "type": "github-handy-arrows",
+      "repo": "Eronred/handy-arrows",
+      "destSubdir": "Tech_Icons_SVGs/06_Hand_Drawn_Doodles/handy_arrows",
+      "label": "Handy Arrows, Doodles, Illustrations & Underlines",
+      "license": "See upstream README (no explicit LICENSE file)",
+      "sourceUrl": "https://github.com/Eronred/handy-arrows"
+    },
+    {
+      "id": "k8s",
+      "type": "github-subtree",
+      "repo": "kubernetes/community",
+      "treePath": "icons/svg",
+      "destSubdir": "Tech_Icons_SVGs/07_Cloud_Kubernetes_Icons",
+      "label": "Kubernetes Official Architecture Icons",
+      "license": "Apache-2.0",
+      "sourceUrl": "https://github.com/kubernetes/community/tree/master/icons/svg"
+    }
+  ],
+  "lutPacks": [
+    {
+      "id": "film-luts",
+      "repo": "YahiaAngelo/Film-Luts",
+      "destSubdir": "Motion_Graphics_LUTs/LUTs/01_Film_Luts_MIT",
+      "label": "G'MIC Film Emulation LUTs",
+      "license": "MIT"
+    },
+    {
+      "id": "slaycamera",
+      "repo": "slaycamera/luts",
+      "destSubdir": "Motion_Graphics_LUTs/LUTs/02_SlayCamera_Cinematic",
+      "label": "SlayCamera Cinematic 3D LUTs",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "sfxPacks": [
+    {
+      "id": "kenney-iface",
+      "type": "kenney",
+      "repo": "Calinou/kenney-interface-sounds",
+      "prefix": "iface",
+      "destSubdir": "SFX/CC0_Kenney_UI_Pack/iface",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "kenney-ui",
+      "type": "kenney",
+      "repo": "Calinou/kenney-ui-audio",
+      "prefix": "ui",
+      "destSubdir": "SFX/CC0_Kenney_UI_Pack/ui",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "uisfx",
+      "type": "uisfx",
+      "repo": "romainsimon/uisfx",
+      "destSubdir": "SFX/CC0_UISFX_Modern",
+      "license": "CC0-1.0 (audio)"
+    }
+  ],
+  "wikimediaBrollQueries": [
+    { "query": "circuit board", "destSubdir": "Stock_B-Roll/01_Tech_Computing_Hardware", "maxClips": 2 },
+    { "query": "typing keyboard", "destSubdir": "Stock_B-Roll/01_Tech_Computing_Hardware", "maxClips": 2 },
+    { "query": "robot arm", "destSubdir": "Stock_B-Roll/01_Tech_Computing_Hardware", "maxClips": 2 },
+    { "query": "NASA earth night", "destSubdir": "Stock_B-Roll/02_Science_Space_Data", "maxClips": 2 },
+    { "query": "city night timelapse", "destSubdir": "Stock_B-Roll/03_Abstract_Lights_Motion", "maxClips": 2 }
+  ]
+}

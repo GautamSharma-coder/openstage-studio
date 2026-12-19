@@ -1,0 +1,56 @@
+# Keep this starter repo lightweight — downloaded open-source assets
+# are restored with one click via SETUP_ONE_CLICK.bat / setup_one_click.sh
+
+# Downloaded shared asset payloads
+02_Shared_Assets/Tech_Icons_SVGs/*
+!02_Shared_Assets/Tech_Icons_SVGs/.gitkeep
+02_Shared_Assets/Motion_Graphics_LUTs/LUTs/*
+!02_Shared_Assets/Motion_Graphics_LUTs/LUTs/.gitkeep
+02_Shared_Assets/Motion_Graphics_LUTs/Motion_Graphics/*
+!02_Shared_Assets/Motion_Graphics_LUTs/Motion_Graphics/.gitkeep
+02_Shared_Assets/Stock_B-Roll/*/*
+!02_Shared_Assets/Stock_B-Roll/*/.gitkeep
+02_Shared_Assets/Stock_B-Roll/CREDITS.json
+02_Shared_Assets/SFX/*/*
+!02_Shared_Assets/SFX/*/.gitkeep
+02_Shared_Assets/Music/*/*
+!02_Shared_Assets/Music/*/.gitkeep
+
+# Personal active projects & published exports
+04_Active_Projects/*
+!04_Active_Projects/.gitkeep
+05_Archive/2026/*
+!05_Archive/2026/.gitkeep
+
+# Personal brand files & downloaded fonts (keep official OpenStage logo SVGs)
+01_Brand_Kit/Logos_Icons/*
+!01_Brand_Kit/Logos_Icons/.gitkeep
+!01_Brand_Kit/Logos_Icons/openstage-*.svg
+01_Brand_Kit/Fonts/*
+!01_Brand_Kit/Fonts/.gitkeep
+06_Tools_Setup/.venv_tts/
+__pycache__/
+*.pyc
+*.ttf
+*.otf
+*.onnx
+*.bin
+*.srt
+
+# Large media & OS files
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.flac
+*.cube
+*.3dl
+*.drp
+*.prproj
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

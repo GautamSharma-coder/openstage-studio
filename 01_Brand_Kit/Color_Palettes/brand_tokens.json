@@ -1,0 +1,29 @@
+{
+  "brand": {
+    "vibe": "Dark Mode Sleek",
+    "pacing": "Fast & Punchy",
+    "formats": ["16:9", "9:16"]
+  },
+  "colors": {
+    "bgPrimary": "#0B1118",
+    "bgSurface": "#141F29",
+    "borderSubtle": "#2B3A42",
+    "textPrimary": "#F3F6F4",
+    "textSecondary": "#A5B5B0",
+    "accentLime": "#C6F277",
+    "accentCoral": "#FF8066",
+    "semanticSuccess": "#74D99F",
+    "semanticError": "#FF6B6B"
+  },
+  "typography": {
+    "headline": "Space Grotesk",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "audio": {
+    "targetLufs": -14,
+    "truePeakDb": -1.0,
+    "musicBedLufs": -26,
+    "sfxLufs": -17
+  }
+}

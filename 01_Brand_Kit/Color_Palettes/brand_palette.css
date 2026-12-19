@@ -1,0 +1,24 @@
+:root {
+  /* Backgrounds */
+  --bg-primary: #0B1118;
+  --bg-surface: #141F29;
+  --border-subtle: #2B3A42;
+
+  /* Text */
+  --text-primary: #F3F6F4;
+  --text-secondary: #A5B5B0;
+
+  /* Accents */
+  --accent-lime: #C6F277;
+  --accent-coral: #FF8066;
+  --accent-gradient: linear-gradient(135deg, #C6F277 0%, #FF8066 100%);
+
+  /* Semantic */
+  --semantic-success: #74D99F;
+  --semantic-error: #FF6B6B;
+
+  /* Typography */
+  --font-headline: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
